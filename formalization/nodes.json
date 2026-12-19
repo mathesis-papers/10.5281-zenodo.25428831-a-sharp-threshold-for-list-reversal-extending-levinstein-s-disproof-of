@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:talmage-2026-list-reversal-maximum-monotonicity:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "a235b494ae170445e210d4b9d1d8ed4b0f4b8309",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/a235b494ae170445e210d4b9d1d8ed4b0f4b8309/D5/S0/Rewriting/TalmageListReversalRefutation.lean"
+      },
+      "lineage": "collected:talmage-2026-list-reversal-maximum-monotonicity:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "talmage-2026-list-reversal-maximum-monotonicity",
+      "scope": "in_scope",
+      "statement": "Let a list of length $k$ have largest entries $n>m\\ge3$. If $n\\ge2m+3$,\nevery permutation is reachable with intermediate length at most $k+1$.\nFor each $m\\ge3$ the threshold is sharp even for reversal.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp threshold for list reversal extending Levinstein’s disproof of Talmage’s monotonicity conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "talmage-2026-list-reversal-maximum-monotonicity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:talmage-2026-list-reversal-maximum-monotonicity:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "a235b494ae170445e210d4b9d1d8ed4b0f4b8309",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/a235b494ae170445e210d4b9d1d8ed4b0f4b8309/D5/S0/Rewriting/TalmageListReversalRefutation.lean"
+      },
+      "lineage": "collected:talmage-2026-list-reversal-maximum-monotonicity:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "talmage-2026-list-reversal-maximum-monotonicity",
+      "scope": "in_scope",
+      "statement": "Talmage's implication fails at every length $k\\ge2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp threshold for list reversal extending Levinstein’s disproof of Talmage’s monotonicity conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "talmage-2026-list-reversal-maximum-monotonicity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:talmage-2026-list-reversal-maximum-monotonicity:1:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "a235b494ae170445e210d4b9d1d8ed4b0f4b8309",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/a235b494ae170445e210d4b9d1d8ed4b0f4b8309/D5/S0/Rewriting/TalmageListReversalRefutation.lean"
+      },
+      "lineage": "collected:talmage-2026-list-reversal-maximum-monotonicity:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "talmage-2026-list-reversal-maximum-monotonicity",
+      "scope": "in_scope",
+      "statement": "Let $L_n=(1,2,n,3)$ for integers $n\\ge4$. For $n\\le8$ the list has no\nlegal move. For $n\\ge9$ the minimum number of moves to reverse $L_n$ is six.\nThe number of shortest reversals, counted as sequences of lists, is then\n\\[\n 2\\,\\#\\{(x,y)\\in\\mathbb Z^2 : x+y=n,\\ x,y\\ge4,\\ y\\notin\\{x,x+2,x+3\\}\\}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp threshold for list reversal extending Levinstein’s disproof of Talmage’s monotonicity conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "talmage-2026-list-reversal-maximum-monotonicity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:talmage-2026-list-reversal-maximum-monotonicity:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "a235b494ae170445e210d4b9d1d8ed4b0f4b8309",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/a235b494ae170445e210d4b9d1d8ed4b0f4b8309/D5/S0/Rewriting/TalmageListReversalRefutation.lean"
+      },
+      "lineage": "collected:talmage-2026-list-reversal-maximum-monotonicity:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "talmage-2026-list-reversal-maximum-monotonicity",
+      "scope": "in_scope",
+      "statement": "At fixed cap nine, $L_7$ and $L_9$ are reversible and $L_8$ is not.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp threshold for list reversal extending Levinstein’s disproof of Talmage’s monotonicity conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "talmage-2026-list-reversal-maximum-monotonicity"
+    }
+  ]
+}
